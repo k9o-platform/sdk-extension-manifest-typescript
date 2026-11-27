@@ -1,0 +1,23 @@
+{
+  "name": "@k9o/extension-manifest",
+  "version": "1.6.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "description": "Manifest builder, permission grants and types for Kilimanjaro extensions.",
+  "license": "Apache-2.0",
+  "homepage": "https://kilimanjaro.dev",
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/k9o-platform/sdk-extension-manifest-typescript.git"
+  }
+}
